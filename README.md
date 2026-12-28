@@ -13,7 +13,7 @@ ____
 
 1. Клонируйте репозиторий:
    ```bash
-   git clone [https://github.com/Sergey-Shinkevich/Country_Airplanes.git](https://github.com/Sergey-Shinkevich/Country_Airplanes.git)
+   git clone https://github.com/Sergey-Shinkevich/Country_Airplanes.git
    ```
 2. Установите зависимости через Poetry:
    ```bash
