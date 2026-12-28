@@ -13,17 +13,20 @@ ____
 
 1. Клонируйте репозиторий:
    ```bash
-   git clone [https://github.com/Sergey-Shinkevich/Country_Airplanes.git] (https://github.com/Sergey-Shinkevich/Country_Airplanes.git)
+   git clone [https://github.com/Sergey-Shinkevich/Country_Airplanes.git](https://github.com/Sergey-Shinkevich/Country_Airplanes.git)
+   ```
 2. Установите зависимости через Poetry:
    ```bash
    poetry install
+   ```
 3. Для запуска тестов и генерации отчета о покрытии:
    ```bash
-   pytest --cov=src
+   poetry run pytest --cov=src
+   ```
 ____
 ## Использованные API сервисы
-- Для получения координат стран: Open Street Map https://nominatim.openstreetmap.org/
-- Для получения данных о воздушных судах: Open Sky Network https://opensky.network.org/ 
+- Для получения координат стран: Open Street Map [https://nominatim.openstreetmap.org/](https://nominatim.openstreetmap.org/)
+- Для получения данных о воздушных судах: Open Sky Network [https://opensky-network.org/](https://opensky-network.org/)
 ____
 ## Ограничения
 Обработка антимеридиана: текущая реализация не поддерживает ограничивающие рамки (bounding boxes), пересекающие 180-й меридиан (антимеридиан). Запросы, охватывающие области, разделенные этой линией, могут приводить к ошибкам API. Учитывая масштаб проекта, данная функциональность исключена из текущей версии.
@@ -57,5 +60,5 @@ tests\test_file_operation.py      26      0   100%
 tests\test_utils.py               17      0   100%
 --------------------------------------------------
 TOTAL                            258     40    84%
-
+```
 
